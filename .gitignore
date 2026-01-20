@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.env
+
+# Kedro
+.kedro/
+.telemetry
+logs/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+dbt/.user.yml
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# Data files (don't commit large data)
+data/raw/*.csv
+data/intermediate/*.parquet
+data/analytics/*.duckdb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/

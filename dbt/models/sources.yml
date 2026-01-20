@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: spark_output
+    description: "Data produced by the Spark transformation step"
+    meta:
+      external_location: "../data/intermediate/trips_cleaned.parquet"
+    tables:
+      - name: trips_cleaned
+        description: "Cleaned and transformed taxi trip data"
+        external_location: "../data/intermediate/trips_cleaned.parquet"

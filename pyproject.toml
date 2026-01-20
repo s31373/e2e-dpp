@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "capstone"
+version = "0.1.0"
+description = "End-to-end data platform capstone project"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+capstone = "capstone.__main__:main"
+
+[project.entry-points."kedro.hooks"]
+
+[tool.kedro]
+package_name = "capstone"
+project_name = "capstone"
+kedro_init_version = "1.1.1"
+source_dir = "src"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.kedro_telemetry]
+project_id = "584da48e3fbc48279baea33b32828946"

@@ -1,0 +1,18 @@
+# Pipeline parameters
+
+# NYC TLC Yellow Taxi data - using 2023-01 sample
+# Source: NYC Taxi & Limousine Commission
+taxi_data_url: "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-01.parquet"
+
+# Validation thresholds
+min_row_count: 50000
+required_columns:
+  - tpep_pickup_datetime
+  - tpep_dropoff_datetime
+  - passenger_count
+  - trip_distance
+  - fare_amount
+  - payment_type
+
+# Output paths
+output_csv_path: "data/raw/taxi_trips.csv"

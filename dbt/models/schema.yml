@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: stg_trips
+    description: "Staging layer - cleaned taxi trip data from Spark"
+    columns:
+      - name: payment_type
+        description: "Payment type code (1=Credit, 2=Cash, etc.)"
+      - name: fare_amount
+        description: "Fare amount in USD"
+      - name: trip_distance
+        description: "Trip distance in miles"
+      - name: trip_duration_minutes
+        description: "Calculated trip duration"
+      - name: passenger_count
+        description: "Number of passengers"
+
+  - name: payment_type_metrics
+    description: "Aggregated metrics grouped by payment method"
+    columns:
+      - name: payment_type
+        description: "Payment type code"
+      - name: payment_method
+        description: "Human-readable payment method name"
+      - name: total_trips
+        description: "Count of trips for this payment type"
+      - name: total_revenue
+        description: "Sum of all fares"
+      - name: avg_fare
+        description: "Average fare amount"
+      - name: avg_distance_miles
+        description: "Average trip distance"
+      - name: avg_duration_mins
+        description: "Average trip duration in minutes"
+      - name: avg_passengers
+        description: "Average passengers per trip"
+
+  - name: trip_summary
+    description: "Overall summary statistics for all trips"
+    columns:
+      - name: total_trips
+        description: "Total number of trips in dataset"
+      - name: total_revenue
+        description: "Total fare revenue"
+      - name: average_fare
+        description: "Mean fare amount"

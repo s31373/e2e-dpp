@@ -1,0 +1,12 @@
+# Data catalog for taxi trip processing pipeline
+# Defines how datasets are loaded and saved
+
+raw_taxi_data:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/raw/taxi_trips.csv
+  load_args:
+    low_memory: false
+
+validated_taxi_data:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/raw/taxi_trips_validated.csv
